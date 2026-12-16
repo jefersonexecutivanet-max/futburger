@@ -13,5 +13,13 @@
     "backup": "node scripts/backup.js",
     "restore": "node scripts/restore.js",
     "test": "node scripts/smoke-test.mjs"
-  }
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {}
 }
