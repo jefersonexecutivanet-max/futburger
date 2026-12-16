@@ -1,0 +1,17 @@
+node_modules/
+**/node_modules/
+web/dist/
+server/data/
+server/data/**
+*.db
+*.db-shm
+*.db-wal
+*.log
+.git/
+.gitignore
+INICIAR.bat
+TUNEL.bat
+TESTES.md
+README.md
+DEPLOY.md
+render.yaml
